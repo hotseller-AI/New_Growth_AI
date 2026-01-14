@@ -1,0 +1,44 @@
+# 의존성 폴더
+/node_modules
+/.pnp
+.pnp.js
+
+# 테스트
+/coverage
+
+# Next.js 빌드 결과
+/.next/
+/out/
+
+# 프로덕션 빌드
+/build
+
+# 환경 변수 - 절대 커밋 금지!
+.env*.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# 디버그 로그
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS 파일
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
